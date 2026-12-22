@@ -1,0 +1,14 @@
+{
+  "workbench.colorCustomizations": {},
+  "python.envFile": "${workspaceFolder}/.databricks/.databricks.env",
+  "databricks.python.envFile": "${workspaceFolder}/.env",
+  "python.analysis.extraPaths": [
+    "./client/src/pages",
+    "./client",
+    "./client",
+    "./client",
+    "./client/src",
+    "./client"
+  ],
+  "java.compile.nullAnalysis.mode": "automatic"
+}
